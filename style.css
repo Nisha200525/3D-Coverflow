@@ -1,0 +1,354 @@
+*{
+    padding: 0px;
+    background-color: rgb(14, 14, 49);
+}
+
+header .logo {
+/* background-color: rgb(7, 53, 53); */
+display: flex;
+justify-content: space-around; 
+color: rgba(201, 9, 9, 0.924);
+}
+.menubr  li {
+    list-style-type: none;
+    display: inline-block;
+    padding: 10px;
+    font-size: 20px;
+}
+ header  .gol{
+    color: #000;
+    font-size: 30px;
+     display: none;
+}
+.menubr ul a{
+    text-decoration: none;
+    padding: 10px;
+    color: #fff;
+}
+.menubr ul a:hover{
+    background-color: burlywood;
+    color: black;
+    font-size: 25px;
+    transition: all 0.10sec ease-in-out;
+    border-radius: 10px;
+    font-style: italic;
+}
+.animation{
+    /* background-color: rgb(5, 5, 27); */
+}
+.anime{
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      flex-direction: column;
+      height: 90vh;
+      /* width: 1500px; */
+      margin: 0px;
+      
+      /* background: #111; */
+      color: white;
+      font-family: Arial, sans-serif;
+      
+    }
+    .swiper-wrapper img{
+        width: 700px;
+    }
+    h2 {
+      margin: 0px 0 5px;
+    }
+
+    p {
+      margin: 0 0 20px;
+      color: #bbb;
+    }
+
+    .swiper {
+      width: 80%;
+      padding-top: 50px;
+      padding-bottom: 50px;
+    }
+
+    .swiper-slide {
+      background-position: center;
+      background-size: cover;
+      width: 300px;
+      height: 400px;
+      border-radius: 20px;
+      overflow: hidden;
+    }
+
+    .swiper-slide img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+.formpartssss {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* background-color: rgb(14, 14, 49); */
+    color: #fff;
+  
+}
+.in :hover{
+color: mediumslateblue;
+
+}
+.touch{
+  text-align: center;
+}
+.touch h1{
+color:rgb(172, 11, 11);
+font-size: 29px;
+}
+.touch p{
+   font-size: 20px; 
+}
+.connect{
+   font-size: 20px;
+}
+
+.icon i{
+    font-size: 30px;
+    padding: 10px;
+    color: brown;
+}
+.icon {
+    border: 2px solid;
+    width: 500px;
+    display: flex;
+    border-radius: 10px;
+    margin: 30px;
+}
+.icon2 {
+    border: 2px solid;
+    width: 500px;
+    display: flex;
+    border-radius: 10px;
+    margin: 30px;
+}
+.icon2 i{
+    font-size: 30px;
+    padding: 10px;
+    color: brown;
+    
+}
+.icon3 {
+    border: 2px solid;
+    width: 500px;
+    display: flex;
+    border-radius: 10px;
+    margin: 30px;
+}
+.icon3 i{
+    font-size: 30px;
+    padding: 10px;
+    color: brown;
+    
+}
+.icon4 {
+    border: 2px solid;
+    width: 500px;
+    display: flex;
+    border-radius: 10px;
+    margin: 30px;
+   
+}
+.icon4 i{
+    font-size: 30px; 
+    padding: 10px; 
+    color: rgb(151, 132, 132);  
+}
+.lables{
+    background-color: rgb(39, 10, 66);
+    width: 500px;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 30px;
+    display: block;
+    height: 600px;
+    color: #fff;
+}
+
+label{
+    font-size: 23px;
+    
+}
+ input{
+    width: 100%;
+    height: 30px;
+} 
+
+.bttn input{
+    width: 150px;
+    padding: 5px;
+    margin: 10px;
+    background-color: darkgreen;
+    color: #fff;
+    font-size: 18px;
+}
+
+
+.connect {
+     display: block;
+     padding: 30px;
+}
+.cover{
+    border: 2px solid;
+    border-radius: 20px;
+    /* background-color: rgb(21, 17, 52); */
+    color: #fff;
+    width: 450px;
+    height: 330px;
+    margin: 150px;
+    align-items: center;
+    padding: 10px;
+   
+}
+.coverss{
+    display: flex;
+}
+.cover img{
+    width: 50px;
+    padding: 20px 200px;
+   
+}
+.coverflow{
+    font-size: 20px;
+}
+.disss{
+    /* background-color: rgb(23, 23, 63); */
+    color: #fff;
+}
+.cover h1 {
+     padding: 0px 100px;
+     font-size: 20px;
+}
+.cover p{
+    padding:0px 100px ;
+    font-size: 19px;
+}
+
+.cover button{
+    border: 2px solid rgb(7, 7, 111);
+    width: 100px;
+    margin: 10px;
+    height: 30px;
+    text-align: center;
+    border-radius: 50px;
+    list-style-type: none;
+    padding:  5px;
+    color: #fff;
+
+}
+.cover button a{
+    color: #fff;
+    text-decoration: none;
+}
+.cover button a:hover{
+    color: royalblue;
+
+}
+.effect{
+    border: 2px solid ;
+    padding: 10px;
+    margin: 10px;
+    border-radius: 40px;
+    /* background-color: rgb(2, 2, 47); */
+    height: 200px;
+   
+   
+}
+.effect .desih {
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.effect .design{
+    /* padding: 10px; */
+    display: flex;
+    justify-content: space-evenly;
+}
+.effect h1{
+    color: rgb(7, 7, 161);
+    font-size: 30px;
+  
+}
+.effect p{
+    font-size: 18px;
+   
+}
+.bttn0 button {
+    padding: 15px 30px;
+    border-radius: 30px;
+    font-weight: 600px;
+    color: #fff;
+    background-color: cornflowerblue;
+    display: block;
+    gap: 10px;
+    transition: all 0.3ease;
+    margin: 10px 600px;
+     }
+     .bttn0 :hover{
+      align-items: center;
+      color: rgb(37, 3, 70);
+     }
+     
+.gallery button:hover{
+    background-color: darkblue;
+}
+.gallery i{
+    font-size: 30px;
+    color: #fff; 
+      
+}
+.ion li {
+  list-style-type: none;
+    padding: 20px 150px;
+    
+   
+}
+
+
+.dis{
+    text-align: center;
+}
+.section2{
+    /* background-color: rgb(21, 17, 52) ; */
+    color: #fff;
+}
+.dis h1{
+    color: rgb(112, 101, 180);
+    font-size: 30px;
+}
+@media (min-width:320px)and(max-width:480px){
+.logo{
+    display: block;
+} 
+.gol{
+    display: block;
+}
+.header .menubr ul li{
+    display: block;
+}  
+.disss{
+    display: block;
+}
+.coverss {
+width: 200px;
+display: block;
+
+} 
+.coverss {
+    display: block;
+}
+.formpartssss{
+    display: block;
+}
+}
+
+
+
+
+
